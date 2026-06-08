@@ -1,0 +1,19 @@
+{
+  "products": [],
+  "lastUpdated": "2026-06-08T23:07:31.055Z",
+  "results": [
+    {
+      "brand": "Trendyol",
+      "count": 0,
+      "error": "fetch failed"
+    },
+    {
+      "brand": "H&M",
+      "count": 0
+    },
+    {
+      "brand": "Boyner",
+      "count": 0
+    }
+  ]
+}

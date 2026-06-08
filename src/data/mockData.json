@@ -1,0 +1,332 @@
+{
+  "brands": [
+    { "name": "H&M", "slug": "hm", "logo": "/brands/hm.svg" },
+    { "name": "ZARA", "slug": "zara", "logo": "/brands/zara.svg" },
+    { "name": "Nike", "slug": "nike", "logo": "/brands/nike.svg" },
+    { "name": "Beymen", "slug": "beymen", "logo": "/brands/beymen.svg" },
+    { "name": "Wunder", "slug": "wunder", "logo": "/brands/wunder.svg" },
+    { "name": "Trendyol", "slug": "trendyol", "logo": "/brands/trendyol.svg" },
+    { "name": "Boyner", "slug": "boyner", "logo": "/brands/boyner.svg" }
+  ],
+  "products": [
+    {
+      "id": "hm-001",
+      "name": "Oversize Pamuklu T-Shirt",
+      "brand": "H&M",
+      "category": "Giyim",
+      "originalPrice": 499,
+      "discountedPrice": 249,
+      "discountPercentage": 50,
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=500&fit=crop",
+      "url": "https://www2.hm.com/tr_tr/sale/shopbyproductladies/view-all.html"
+    },
+    {
+      "id": "hm-002",
+      "name": "Slim Fit Chino Pantolon",
+      "brand": "H&M",
+      "category": "Giyim",
+      "originalPrice": 899,
+      "discountedPrice": 539,
+      "discountPercentage": 40,
+      "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=400&h=500&fit=crop",
+      "url": "https://www2.hm.com/tr_tr/sale/shopbyproductmen/view-all.html"
+    },
+    {
+      "id": "hm-003",
+      "name": "Deri Görünümlü Biker Ceket",
+      "brand": "H&M",
+      "category": "Giyim",
+      "originalPrice": 1799,
+      "discountedPrice": 1079,
+      "discountPercentage": 40,
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=500&fit=crop",
+      "url": "https://www2.hm.com/tr_tr/sale/shopbyproductmen/view-all.html"
+    },
+    {
+      "id": "hm-004",
+      "name": "Relaxed Fit Hoodie",
+      "brand": "H&M",
+      "category": "Giyim",
+      "originalPrice": 699,
+      "discountedPrice": 399,
+      "discountPercentage": 43,
+      "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=500&fit=crop",
+      "url": "https://www2.hm.com/tr_tr/sale/shopbyproductmen/view-all.html"
+    },
+    {
+      "id": "zara-001",
+      "name": "Crop Blazer Ceket",
+      "brand": "ZARA",
+      "category": "Giyim",
+      "originalPrice": 2999,
+      "discountedPrice": 1799,
+      "discountPercentage": 40,
+      "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=500&fit=crop",
+      "url": "https://www.zara.com/tr/"
+    },
+    {
+      "id": "zara-002",
+      "name": "Wide Leg Jean Pantolon",
+      "brand": "ZARA",
+      "category": "Giyim",
+      "originalPrice": 1299,
+      "discountedPrice": 779,
+      "discountPercentage": 40,
+      "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=400&h=500&fit=crop",
+      "url": "https://www.zara.com/tr/"
+    },
+    {
+      "id": "zara-003",
+      "name": "Saten Midi Etek",
+      "brand": "ZARA",
+      "category": "Giyim",
+      "originalPrice": 1599,
+      "discountedPrice": 799,
+      "discountPercentage": 50,
+      "image": "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=400&h=500&fit=crop",
+      "url": "https://www.zara.com/tr/"
+    },
+    {
+      "id": "zara-004",
+      "name": "Zincir Detaylı Çanta",
+      "brand": "ZARA",
+      "category": "Çanta",
+      "originalPrice": 1599,
+      "discountedPrice": 799,
+      "discountPercentage": 50,
+      "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&h=500&fit=crop",
+      "url": "https://www.zara.com/tr/"
+    },
+    {
+      "id": "nike-001",
+      "name": "Air Max 90 Essential",
+      "brand": "Nike",
+      "category": "Ayakkabı",
+      "originalPrice": 4299,
+      "discountedPrice": 2999,
+      "discountPercentage": 30,
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=500&fit=crop",
+      "url": "https://www.nike.com/tr/"
+    },
+    {
+      "id": "nike-002",
+      "name": "Dri-FIT Running T-Shirt",
+      "brand": "Nike",
+      "category": "Spor",
+      "originalPrice": 1199,
+      "discountedPrice": 719,
+      "discountPercentage": 40,
+      "image": "https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=400&h=500&fit=crop",
+      "url": "https://www.nike.com/tr/"
+    },
+    {
+      "id": "nike-003",
+      "name": "Tech Fleece Jogger",
+      "brand": "Nike",
+      "category": "Spor",
+      "originalPrice": 2799,
+      "discountedPrice": 1959,
+      "discountPercentage": 30,
+      "image": "https://images.unsplash.com/photo-1552902865-b72c031ac5ea?w=400&h=500&fit=crop",
+      "url": "https://www.nike.com/tr/"
+    },
+    {
+      "id": "nike-004",
+      "name": "Revolution 6 Koşu Ayakkabısı",
+      "brand": "Nike",
+      "category": "Ayakkabı",
+      "originalPrice": 2499,
+      "discountedPrice": 1499,
+      "discountPercentage": 40,
+      "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400&h=500&fit=crop",
+      "url": "https://www.nike.com/tr/"
+    },
+    {
+      "id": "nike-005",
+      "name": "Heritage Sırt Çantası",
+      "brand": "Nike",
+      "category": "Çanta",
+      "originalPrice": 999,
+      "discountedPrice": 599,
+      "discountPercentage": 40,
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=500&fit=crop",
+      "url": "https://www.nike.com/tr/"
+    },
+    {
+      "id": "beymen-001",
+      "name": "İpek Karışımlı Gömlek",
+      "brand": "Beymen",
+      "category": "Giyim",
+      "originalPrice": 5999,
+      "discountedPrice": 2999,
+      "discountPercentage": 50,
+      "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400&h=500&fit=crop",
+      "url": "https://www.beymen.com/"
+    },
+    {
+      "id": "beymen-002",
+      "name": "Yün Kaşmir Palto",
+      "brand": "Beymen",
+      "category": "Giyim",
+      "originalPrice": 14999,
+      "discountedPrice": 8999,
+      "discountPercentage": 40,
+      "image": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=400&h=500&fit=crop",
+      "url": "https://www.beymen.com/"
+    },
+    {
+      "id": "beymen-003",
+      "name": "Deri Loafer Ayakkabı",
+      "brand": "Beymen",
+      "category": "Ayakkabı",
+      "originalPrice": 8499,
+      "discountedPrice": 5099,
+      "discountPercentage": 40,
+      "image": "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?w=400&h=500&fit=crop",
+      "url": "https://www.beymen.com/"
+    },
+    {
+      "id": "beymen-004",
+      "name": "Hakiki Deri Evrak Çantası",
+      "brand": "Beymen",
+      "category": "Çanta",
+      "originalPrice": 12999,
+      "discountedPrice": 7799,
+      "discountPercentage": 40,
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=500&fit=crop&q=80",
+      "url": "https://www.beymen.com/"
+    },
+    {
+      "id": "wunder-001",
+      "name": "Oversize Kapüşonlu Sweatshirt",
+      "brand": "Wunder",
+      "category": "Giyim",
+      "originalPrice": 1299,
+      "discountedPrice": 779,
+      "discountPercentage": 40,
+      "image": "https://images.unsplash.com/photo-1578768079470-c7e3cc321e68?w=400&h=500&fit=crop",
+      "url": "https://www.wfrwunder.com/"
+    },
+    {
+      "id": "wunder-002",
+      "name": "Cargo Jogger Pantolon",
+      "brand": "Wunder",
+      "category": "Giyim",
+      "originalPrice": 999,
+      "discountedPrice": 599,
+      "discountPercentage": 40,
+      "image": "https://images.unsplash.com/photo-1517438476312-10d79c077509?w=400&h=500&fit=crop",
+      "url": "https://www.wfrwunder.com/"
+    },
+    {
+      "id": "wunder-003",
+      "name": "Chunky Platform Sneaker",
+      "brand": "Wunder",
+      "category": "Ayakkabı",
+      "originalPrice": 1899,
+      "discountedPrice": 1139,
+      "discountPercentage": 40,
+      "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400&h=500&fit=crop",
+      "url": "https://www.wfrwunder.com/"
+    },
+    {
+      "id": "wunder-004",
+      "name": "Minimalist Kol Saati",
+      "brand": "Wunder",
+      "category": "Aksesuar",
+      "originalPrice": 2499,
+      "discountedPrice": 1249,
+      "discountPercentage": 50,
+      "image": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=400&h=500&fit=crop",
+      "url": "https://www.wfrwunder.com/"
+    },
+    {
+      "id": "trendyol-001",
+      "name": "Basic Pamuklu Elbise",
+      "brand": "Trendyol",
+      "category": "Giyim",
+      "originalPrice": 599,
+      "discountedPrice": 239,
+      "discountPercentage": 60,
+      "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=500&fit=crop",
+      "url": "https://www.trendyol.com/"
+    },
+    {
+      "id": "trendyol-002",
+      "name": "Bağcıklı Günlük Sneaker",
+      "brand": "Trendyol",
+      "category": "Ayakkabı",
+      "originalPrice": 799,
+      "discountedPrice": 319,
+      "discountPercentage": 60,
+      "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=400&h=500&fit=crop",
+      "url": "https://www.trendyol.com/"
+    },
+    {
+      "id": "trendyol-003",
+      "name": "Güneş Gözlüğü UV400",
+      "brand": "Trendyol",
+      "category": "Aksesuar",
+      "originalPrice": 399,
+      "discountedPrice": 159,
+      "discountPercentage": 60,
+      "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&h=500&fit=crop",
+      "url": "https://www.trendyol.com/"
+    },
+    {
+      "id": "trendyol-004",
+      "name": "Crossbody Mini Çanta",
+      "brand": "Trendyol",
+      "category": "Çanta",
+      "originalPrice": 499,
+      "discountedPrice": 199,
+      "discountPercentage": 60,
+      "image": "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?w=400&h=500&fit=crop",
+      "url": "https://www.trendyol.com/"
+    },
+    {
+      "id": "boyner-001",
+      "name": "Regular Fit Oxford Gömlek",
+      "brand": "Boyner",
+      "category": "Giyim",
+      "originalPrice": 1299,
+      "discountedPrice": 649,
+      "discountPercentage": 50,
+      "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=400&h=500&fit=crop",
+      "url": "https://www.boyner.com.tr/"
+    },
+    {
+      "id": "boyner-002",
+      "name": "Slim Fit Takım Elbise",
+      "brand": "Boyner",
+      "category": "Giyim",
+      "originalPrice": 6999,
+      "discountedPrice": 4199,
+      "discountPercentage": 40,
+      "image": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=400&h=500&fit=crop",
+      "url": "https://www.boyner.com.tr/"
+    },
+    {
+      "id": "boyner-003",
+      "name": "Hakiki Deri Kemer",
+      "brand": "Boyner",
+      "category": "Aksesuar",
+      "originalPrice": 899,
+      "discountedPrice": 449,
+      "discountPercentage": 50,
+      "image": "https://images.unsplash.com/photo-1624222247344-550fb60583dc?w=400&h=500&fit=crop",
+      "url": "https://www.boyner.com.tr/"
+    },
+    {
+      "id": "boyner-004",
+      "name": "Klasik Deri Bot",
+      "brand": "Boyner",
+      "category": "Ayakkabı",
+      "originalPrice": 3499,
+      "discountedPrice": 2099,
+      "discountPercentage": 40,
+      "image": "https://images.unsplash.com/photo-1638247025967-b4e38f787b76?w=400&h=500&fit=crop",
+      "url": "https://www.boyner.com.tr/"
+    }
+  ]
+}
